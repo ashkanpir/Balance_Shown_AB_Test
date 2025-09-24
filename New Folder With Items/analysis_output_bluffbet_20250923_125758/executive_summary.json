@@ -1,0 +1,32 @@
+{
+  "dataset": "bluffbet",
+  "analysis_date": "2025-09-23 12:58:03",
+  "sample_sizes": {
+    "control": 8449,
+    "treatment": 9159,
+    "total": 17608
+  },
+  "primary_metric": {
+    "metric": "My Account Panel Opens",
+    "hypothesis": "Auto-showing balance should REDUCE clicks (H1: Treatment < Control)",
+    "control_rate": "16.55%",
+    "treatment_rate": "21.05%",
+    "difference": "4.50 percentage points",
+    "relative_change": "27.2%",
+    "p_value": 1.1879386363489175e-14,
+    "significant": true,
+    "conclusion": "NOT SUPPORTED"
+  },
+  "secondary_metric": {
+    "metric": "Sportsbook Betting",
+    "hypothesis": "Auto-showing balance should INCREASE betting (H1: Treatment > Control)",
+    "control_rate": "0.237%",
+    "treatment_rate": "0.218%",
+    "difference": "-0.018 percentage points",
+    "relative_change": "-7.8%",
+    "p_value": 0.39916060863667674,
+    "significant": false,
+    "conclusion": "INCONCLUSIVE"
+  },
+  "recommendation": "DO NOT IMPLEMENT - Neither hypothesis supported"
+}

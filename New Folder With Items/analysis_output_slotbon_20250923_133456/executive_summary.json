@@ -1,0 +1,32 @@
+{
+  "dataset": "slotbon",
+  "analysis_date": "2025-09-23 13:35:00",
+  "sample_sizes": {
+    "control": 9260,
+    "treatment": 9875,
+    "total": 19135
+  },
+  "primary_metric": {
+    "metric": "My Account Panel Opens",
+    "hypothesis": "Auto-showing balance should REDUCE clicks (H1: Treatment < Control)",
+    "control_rate": "45.39%",
+    "treatment_rate": "46.71%",
+    "difference": "1.33 percentage points",
+    "relative_change": "2.9%",
+    "p_value": 0.03304526588107426,
+    "significant": true,
+    "conclusion": "NOT SUPPORTED"
+  },
+  "secondary_metric": {
+    "metric": "Sportsbook Betting",
+    "hypothesis": "Auto-showing balance should INCREASE betting (H1: Treatment > Control)",
+    "control_rate": "1.706%",
+    "treatment_rate": "2.481%",
+    "difference": "0.775 percentage points",
+    "relative_change": "45.4%",
+    "p_value": 0.9999042469390576,
+    "significant": false,
+    "conclusion": "INCONCLUSIVE"
+  },
+  "recommendation": "DO NOT IMPLEMENT - Neither hypothesis supported"
+}

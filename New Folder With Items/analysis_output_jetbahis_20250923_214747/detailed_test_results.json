@@ -1,0 +1,54 @@
+{
+  "primary_unique": {
+    "control_rate": 0.11314839791491998,
+    "treatment_rate": 0.18006024151204375,
+    "difference": 0.06691184359712377,
+    "relative_change_pct": 59.136359710048204,
+    "z_statistic": 44.323442445694624,
+    "p_value": 0.0,
+    "ci_lower": 0.06396664583839624,
+    "ci_upper": 0.06985704135585129,
+    "significant": true,
+    "alternative": "greater",
+    "metric": "mobile_my_account_icon_clicked_on_sb_page_uniques_8701"
+  },
+  "secondary_unique": {
+    "control_rate": 0.18387525972369045,
+    "treatment_rate": 0.18092473450965046,
+    "difference": -0.0029505252140399896,
+    "relative_change_pct": -1.6046341516926965,
+    "z_statistic": -1.7903018595266071,
+    "p_value": 0.036702698751377195,
+    "ci_lower": -0.0061807143009263155,
+    "ci_upper": 0.0002796638728463359,
+    "significant": true,
+    "alternative": "less",
+    "metric": "sportsbook_bets_uniques_8531"
+  },
+  "primary_total": {
+    "control_rate": 0.2966500200488463,
+    "treatment_rate": 0.969624446041987,
+    "difference": 0.6729744259931407,
+    "relative_change_pct": 226.85804163516624,
+    "z_statistic": 327.2407059957663,
+    "p_value": 0.0,
+    "ci_lower": 0.6700875257817805,
+    "ci_upper": 0.6758613262045009,
+    "significant": true,
+    "alternative": "greater",
+    "metric": "mobile_my_account_icon_clicked_on_sb_page_totals_8701"
+  },
+  "secondary_total": {
+    "control_rate": 0.8441657857325119,
+    "treatment_rate": 0.8859142240947848,
+    "difference": 0.04174843836227293,
+    "relative_change_pct": 4.9455259935755835,
+    "z_statistic": 28.63181869101256,
+    "p_value": 1.0,
+    "ci_lower": 0.03889560429617131,
+    "ci_upper": 0.044601272428374555,
+    "significant": false,
+    "alternative": "less",
+    "metric": "sportsbook_bets_totals_8531"
+  }
+}

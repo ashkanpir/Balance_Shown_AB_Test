@@ -1,0 +1,63 @@
+{
+  "dataset": "jetbahis",
+  "analysis_date": "2025-09-23 21:56:08",
+  "sample_sizes": {
+    "control": 109732,
+    "treatment": 109891,
+    "total": 219623
+  },
+  "primary_metric_totals": {
+    "metric": "My Account Panel Opens (SB page, TOTALS)",
+    "hypothesis": "Auto-showing balance should REDUCE My Account opens (H1: Treatment < Control)",
+    "control_rate": "29.67%",
+    "treatment_rate": "96.96%",
+    "difference": "67.30 percentage points",
+    "relative_change": "226.9%",
+    "p_value": 0.0,
+    "significant": true,
+    "conclusion": "NOT SUPPORTED"
+  },
+  "secondary_metric_totals": {
+    "metric": "Sportsbook Betting (TOTALS)",
+    "hypothesis": "Auto-showing balance should INCREASE Sportsbook betting (H1: Treatment > Control)",
+    "control_rate": "84.42%",
+    "treatment_rate": "88.59%",
+    "difference": "4.17 percentage points",
+    "relative_change": "4.9%",
+    "p_value": 1.0,
+    "significant": false,
+    "conclusion": "INCONCLUSIVE"
+  },
+  "recommendation": "DO NOT IMPLEMENT \u2014 Neither hypothesis supported.",
+  "power": {
+    "uniques": {
+      "observed_effect_sizes_h": {},
+      "observed_powers_one_tailed": {},
+      "sample_sizes_total": {}
+    },
+    "totals": {
+      "labels": [
+        "My Account (SB) totals",
+        "Sportsbook Bets totals"
+      ],
+      "rate_ratios": [
+        3.2685804163516625,
+        1.0494552599357558
+      ],
+      "rate_ratio_ci": [
+        [
+          3.228260241557428,
+          3.3094041801919434
+        ],
+        [
+          1.0400564830120456,
+          1.05893897167705
+        ]
+      ],
+      "observed_powers_one_tailed": [
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
